@@ -3,7 +3,7 @@
 Personal portfolio website built with pure HTML, CSS, and JavaScript.  
 No frameworks. No dependencies. Just clean code.
 
-🔗 **Live Site:** `https://yourusername.github.io/resume_portfolio/`
+🔗 **Live Site:** `https://laveshagawal.github.io/resume_portfolio/`
 
 ---
 
