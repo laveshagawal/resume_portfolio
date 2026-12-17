@@ -69,8 +69,9 @@ const mobileMenu = document.getElementById('mobileMenu');
 
 if (hamburger && mobileMenu) {
   hamburger.addEventListener('click', () => {
-    mobileMenu.classList.toggle('open');
-    hamburger.classList.toggle('open');
+    const isOpen = mobileMenu.classList.toggle('open');
+    hamburger.classList.toggle('open', isOpen);
+    hamburger.setAttribute('aria-expanded', String(isOpen));
   });
 
   // Close mobile menu on link click
@@ -78,6 +79,28 @@ if (hamburger && mobileMenu) {
     link.addEventListener('click', () => {
       mobileMenu.classList.remove('open');
       hamburger.classList.remove('open');
+      hamburger.setAttribute('aria-expanded', 'false');
     });
   });
 }
+
+// ── PROJECT CATEGORY FILTER ──
+const filterButtons = document.querySelectorAll('.filter-btn');
+const projectCards = document.querySelectorAll('.project-card[data-category]');
+
+filterButtons.forEach(button => {
+  button.addEventListener('click', () => {
+    const filter = button.dataset.filter;
+    filterButtons.forEach(btn => btn.classList.remove('active'));
+    button.classList.add('active');
+
+    projectCards.forEach(card => {
+      const categories = (card.dataset.category || '').split(' ');
+      const show = filter === 'all' || categories.includes(filter);
+      card.classList.toggle('hidden', !show);
+      if (show) {
+        card.classList.add('visible');
+      }
+    });
+  });
+});

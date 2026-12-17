@@ -9,12 +9,12 @@ No frameworks. No dependencies. Just clean code.
 
 ## What's Inside
 
-- **About** — who I am and what I do
-- **Skills** — languages, tools, and technologies
-- **Experience** — DRDO internship details
-- **Projects** — Bluetooth Car & Kanban App
-- **Education** — academic background with scores
-- **Certifications** — Google AI, DevOps, and more
+- **About** — background, academic focus, and engineering interests
+- **Skills** — programming languages, frontend/web, AI/ML & agents, backend & databases, data analytics, tools, and core CS
+- **Experience** — Zoron Infosoft (Python Intern) and DRDO — Defence Laboratory Jodhpur (R&D Intern)
+- **Projects** — interactive category-filtered showcase of 9 projects including *KisanMitra AI 3.0*, *CareerScout (AutoJob AI)*, *Research Agent*, *Finance Data Reconciliation Automation*, *Smart Resume Screening System*, *Retail Sales Data Analytics*, *Image Steganography with AES Encryption*, *Kanban To-Do Web App*, and *Bluetooth-Controlled Car*, plus links to NeetCode/DSA and AICTE ML repositories
+- **Education** — B.E. IT & Engineering (MBM University) and CBSE 12th/10th
+- **Certifications** — DeepLearning.AI / Stanford ML, Google AI Essentials, DevOps, workshops
 - **Contact** — email, phone, LinkedIn, GitHub
 
 ---
@@ -32,9 +32,9 @@ No frameworks. No dependencies. Just clean code.
 
 ```
 resume_portfolio/
-├── index.html      → page structure
-├── style.css       → all styling
-├── script.js       → scroll effects & navigation
+├── index.html      → page structure & content
+├── style.css       → responsive styling & layout
+├── script.js       → scroll effects, mobile menu & project filtering
 └── README.md       → this file
 ```
 
@@ -45,4 +45,5 @@ resume_portfolio/
 **Lavesh Agarwal**  
 B.E. Information Technology — MBM University, Jodhpur  
 📧 laveshagarwal27mbm@gmail.com  
-📞 +91 7014717466
+📞 +91 7014717466  
+🐙 https://github.com/laveshagawal
