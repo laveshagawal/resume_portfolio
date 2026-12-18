@@ -12,7 +12,7 @@ No frameworks. No dependencies. Just clean code.
 - **About** — background, academic focus, and engineering interests
 - **Skills** — programming languages, frontend/web, AI/ML & agents, backend & databases, data analytics, tools, and core CS
 - **Experience** — Zoron Infosoft (Python Intern) and DRDO — Defence Laboratory Jodhpur (R&D Intern)
-- **Projects** — interactive category-filtered showcase of 9 projects including *KisanMitra AI 3.0*, *CareerScout (AutoJob AI)*, *Research Agent*, *Finance Data Reconciliation Automation*, *Smart Resume Screening System*, *Retail Sales Data Analytics*, *Image Steganography with AES Encryption*, *Kanban To-Do Web App*, and *Bluetooth-Controlled Car*, plus links to NeetCode/DSA and AICTE ML repositories
+- **Projects** — interactive category-filtered showcase of 8 projects including *KisanMitra AI 3.0*, *Research Agent*, *Finance Data Reconciliation Automation*, *Smart Resume Screening System*, *Retail Sales Data Analytics*, *Image Steganography with AES Encryption*, *Kanban To-Do Web App*, and *Bluetooth-Controlled Car*, plus links to NeetCode/DSA and AICTE ML repositories
 - **Education** — B.E. IT & Engineering (MBM University) and CBSE 12th/10th
 - **Certifications** — DeepLearning.AI / Stanford ML, Google AI Essentials, DevOps, workshops
 - **Contact** — email, phone, LinkedIn, GitHub
